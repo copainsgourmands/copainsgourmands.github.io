@@ -1,4 +1,9 @@
 ﻿slug;inclure;statut;nom;note;cuisine;prix;adresse;autres_adresses;ville;arrondissement;lat;lng;date;avis;avis_en;instagram_resto;lien_instagram;photos;position;adresse_geocodee;sources_export
+wildflowers;oui;"adresse manquante ; pas sur la carte ; avis à traduire en français (colonne avis)";Wildflowers;;Méditerranéen;€€€€;;Newson’s Yard, 57 Pimlico Rd, London;London;;;;2026-12-05;;"A must-visit during my weekends in London!
+Mediterranean-inspired cuisine, seasonal ingredients and charcoal cooking. A restaurant recommended by the Michelin Guide!
+
+~ starters: £14–26
+~ main courses & sharing plates: £38–165";wildflowers.restaurant;https://www.instagram.com/p/DgkJ6-5F6PI/;photos/wildflowers/0.webp|photos/wildflowers/1.webp|photos/wildflowers/2.webp|photos/wildflowers/3.webp|photos/wildflowers/4.webp|photos/wildflowers/5.webp|photos/wildflowers/6.webp|photos/wildflowers/7.webp|photos/wildflowers/8.webp|photos/wildflowers/9.webp|photos/wildflowers/10.webp|photos/wildflowers/11.webp|photos/wildflowers/12.webp|photos/wildflowers/13.webp|photos/wildflowers/14.webp|photos/wildflowers/15.webp|photos/wildflowers/16.webp;;;17971826148238365.jpg|18122446279999877.jpg|18128250130936570.jpg|18118554548040692.jpg|18067014836529443.jpg|17867880189696928.jpg|18685782631016279.jpg|18137774242667578.jpg|18133824994830790.jpg|18105988928405170.jpg|18098233283163919.jpg|18120091505118824.jpg|17938631715144203.jpg|18077676596783721.jpg|18104341406435487.jpg|18128700527292572.jpg|18113285231225362.jpg
 bonhomme;oui;avis à traduire en anglais (colonne avis_en);Bonhomme;;;€€;58 rue du Faubourg Poissonnière, 75010 Paris;;Paris;10;48.875127;2.348203;2026-11-17;"Une belle adresse bistronomique à découvrir !
 Chez Bonhomme, on se retrouve autour d’une cuisine ouverte, où l’on peut observer les chefs à l’œuvre et découvrir une cuisine de saison avec des assiettes travaillées, de beaux produits et un belle carte des vins !
 Très bonne adresse !!
